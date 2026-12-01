@@ -1,2 +1,9 @@
-# Little-Toon-Stories
-AI generated cartoon stories featuring creative characters, original storytelling, and colorful 3D style visuals.
+## 🎬 Watch the Cartoon
+
+### The Cloud That Forgot How to Rain ☁️🌧️
+
+Meet Nubi, a little cloud who discovers his special gift through kindness, courage, and determination.
+
+Watch the full animated story on YouTube!
+
+[▶ Watch the Full Cartoon on YouTube](https://youtu.be/mjotHHPBEWg?si=diNyukusHp7t0Ggi)
